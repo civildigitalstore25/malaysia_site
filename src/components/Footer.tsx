@@ -95,7 +95,20 @@ export const Footer: React.FC = () => {
           variants={fadeUp}
           className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-[#F8F5EC]/60 gap-4"
         >
-          <p>© 2026 Aasina Curry House. All rights reserved.</p>
+          <div className="space-y-1 text-center sm:text-left">
+            <p>© 2026 Aasina Curry House. All rights reserved.</p>
+            <p>
+              Design and development by{" "}
+              <a
+                href="https://tomscope.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#C99B3B] hover:underline"
+              >
+                Tom Scope Digital Marketing
+              </a>
+            </p>
+          </div>
           <p className="italic text-[#C99B3B]/80 font-serif">Heritage Taste. Growing with Malaysia.</p>
         </motion.div>
       </motion.div>
